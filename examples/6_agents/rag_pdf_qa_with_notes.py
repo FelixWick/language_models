@@ -36,7 +36,7 @@ except Exception:
     HAS_OLLAMA_PY = False
     import requests
 
-OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "gemma3:12b")
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "gemma4")
 OLLAMA_BASE = os.environ.get("OLLAMA_BASE", "http://localhost:11434")
 
 
